@@ -1,0 +1,3 @@
+email,company_size,country,website_visits,email_opens,demo_requested,score,segment
+alice@example.com,enterprise,USA,15,8,yes,104,HOT
+bob@example.com,smb,Italy,4,1,no,26,COLD
